@@ -75,9 +75,44 @@ header{
 .hero-image{
     display:flex;
     align-items: center;
+    justify-content: center;
 }
 #logo img{
     display: flex;
     align-items: center;
+    justify-content: center;
+}
+*{
+    box-sizing: border-box;
+}
+.card-list{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap: 2rem;
+    width:90vw;
+    margin:0 auto;
+    padding:0;
+    text-align: center;
 }
 
+.card img{
+    width:100%;
+    aspect-ratio: 4 / 3;
+    object-fit:cover;
+}
+h2,h1{
+    text-align: center;
+}
+section{
+    margin-bottom: 5rem;
+    margin-top: 5rem;
+}
+h1{ 
+    font-size: 3rem;
+}
+.event-list{
+    text-align: center;
+}
+li{
+    list-style: none;
+}
