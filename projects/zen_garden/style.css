@@ -81,6 +81,7 @@ header{
     display: flex;
     align-items: center;
     justify-content: center;
+<<<<<<< HEAD
 }
 *{
     box-sizing: border-box;
@@ -94,6 +95,9 @@ header{
     padding:0;
     text-align: center;
 }
+=======
+  }
+>>>>>>> refs/remotes/origin/main
 
 .card img{
     width:100%;
