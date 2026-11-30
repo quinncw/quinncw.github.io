@@ -75,9 +75,11 @@ header{
 .hero-image{
     display:flex;
     align-items: center;
+    justify-content: center;
 }
 #logo img{
     display: flex;
     align-items: center;
-}
+    justify-content: center;
+  }
 
