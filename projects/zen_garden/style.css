@@ -35,7 +35,7 @@ address,p, li, a{
     0 0 40px rgba(255, 176, 0, 0.4),
     0 0 80px rgba(255, 176, 0, 0.4);
 }
-
+/*i found this on w3schools. i thought it would be cool for my text to glow so i figured i would use text shadows for that.*/
 a:hover{
     color: 
 	#FFCC00
@@ -103,15 +103,50 @@ h2,h1{
     text-align: center;
 }
 section{
-    margin-bottom: 5rem;
-    margin-top: 5rem;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
 }
 h1{ 
     font-size: 3rem;
 }
-.event-list{
-    text-align: center;
+#events{
+    background-color: #1f1501;
+}
+#quick-links{
+    background-color: #2e1f01;
 }
 li{
     list-style: none;
 }
+#main-nav a {
+  display: block;
+  padding: 14px 20px;
+  text-decoration: none;
+  font-weight: 600;
+}
+#main-nav a:hover{
+    background-color: #2e1f01;
+}
+#school-contact {
+    display: flex;
+    justify-content: space-evenly;
+    background-color:#1f1501;
+}
+#site-footer{
+    background-color:#2e1f01;
+}
+#social a img{
+    width:100px;
+    height: auto;
+}
+#events .more-link{
+    display:flex;
+    justify-content: center; 
+    margin-top: 4rem;
+}
+#events .more-link p a{
+     background-color:#473002;
+     width: fit-content;
+     padding: 12px 16px;
+     border-radius: 6px;
+ }
