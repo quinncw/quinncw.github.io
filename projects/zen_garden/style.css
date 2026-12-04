@@ -135,6 +135,7 @@ li{
 }
 #main-nav a {
   display: block;
+  font-size: 1rem;
   padding: 14px 20px;
   text-decoration: none;
   font-weight: 600;
@@ -170,9 +171,17 @@ li{
         grid-template-columns: 1fr;
         grid-template-rows: auto;
     }
-    .hero-image, #logo img{
+    .hero-image, #logo img, #district-contact a img{
         max-width:100%;
         height: auto;
-    }    
+    }
+    #main-nav{
+        max-width: 100%;
+        font-size: 0.875rem;
+    }
+    #utility-nav{
+    display: flex;
+    justify-content: space-between;
+    }
 }
 
