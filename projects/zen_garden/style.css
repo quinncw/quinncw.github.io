@@ -165,4 +165,14 @@ li{
      padding: 12px 16px;
      border-radius: 6px;
  }
+@media (max-width: 600px){
+    .card-list{
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+    .hero-image{
+        max-width:100;
+        height: auto;
+    }    
+}
 
