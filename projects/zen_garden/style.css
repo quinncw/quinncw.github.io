@@ -68,6 +68,7 @@ a:hover{
 }
 #utility-nav ul{
     display: flex;
+    padding-left: 0px;
     flex-wrap: wrap;
     justify-content:center; 
     justify-content:space-around; 
@@ -83,6 +84,7 @@ header{
     display: block;
 }
 #main-nav .menu{
+    padding-left: 0px;
     display: flex;
     flex-direction:row;
     justify-content: space-evenly;
@@ -135,7 +137,6 @@ li{
 }
 #main-nav a {
   display: block;
-  font-size: 1rem;
   padding: 14px 20px;
   text-decoration: none;
   font-weight: 600;
@@ -177,11 +178,21 @@ li{
     }
     #main-nav{
         max-width: 100%;
-        font-size: 0.875rem;
+        font-size: 0.6rem;
     }
     #utility-nav{
     display: flex;
     justify-content: space-between;
+    }
+    #utility-nav ul li a{
+       font-size: 0.6rem;
+       padding: 5px;
+    }
+    .submenu li a{
+        font-size:0.6rem;
+    }
+    #main-nav a{
+        padding: 5px;
     }
 }
 
