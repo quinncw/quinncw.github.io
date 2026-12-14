@@ -61,7 +61,14 @@ a:hover{
 }
 .quick-link-list{
     display: flex;
+    align-items: center;
+    justify-content: center;
     flex-wrap: wrap;
+    flex-direction: column;
+}
+
+.icon-menu .link-wrapper .link{
+    width: 11%;
 }
 #utility-nav{
     background-color:#1f1501;
@@ -156,17 +163,34 @@ li{
     width:100px;
     height: auto;
 }
-#events .more-link{
+#events .more-link, #news .more-link{
     display:flex;
     justify-content: center; 
     margin-top: 4rem;
 }
-#events .more-link p a{
+.hero-text p{
+    margin-bottom: 4rem;
+}
+#events .more-link a{
      background-color:#473002;
      width: fit-content;
      padding: 12px 16px;
      border-radius: 6px;
  }
+.hero-text .button, #news .more-link a{
+    background-color:#1f1501;
+     width: fit-content;
+     padding: 12px 16px;
+     border-radius: 6px;
+ }
+ .hero-text{
+     text-align: center;
+ }
+@media (min-width: 601px){
+    #main-nav, #utility-nav{
+        font-size: 1.22rem;
+    }
+
 @media (max-width: 600px){
     .card-list{
         grid-template-columns: 1fr;
@@ -195,4 +219,4 @@ li{
         padding: 5px;
     }
 }
-
+  
